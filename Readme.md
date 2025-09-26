@@ -2,6 +2,11 @@
 
 # Interview.ai - Personality Prediction 🤖
 
+## ⚠️ Important Note
+Due to the proprietary and sensitive nature of the data and model architecture, the source code for this repository cannot be publicly disclosed. This README serves as a project overview and technical documentation.
+
+***
+
 ## 🌟 Project Overview
 
 This project is an advanced **Deep Learning** system designed for the automatic prediction of a candidate's personality traits based on their video interview data and CV/resume. It utilizes a **Multi-Modal Approach**, analyzing features extracted from visual cues, audio (speech), and **Natural Language Processing (NLP)** features from the candidate's professional text.
@@ -33,18 +38,34 @@ This project is an advanced **Deep Learning** system designed for the automatic 
 
 ## 🚀 Setup and Installation
 
-Follow these instructions to set up and run the project locally.
+Follow these instructions to understand the intended deployment environment.
 
 ### Prerequisites
 
-Ensure you have Python and Git installed.
-
 * `Python 3.x`
 * `pip`
-* `git`
 
-### 1. Clone the Repository
+### Data Setup
 
-```bash
-git clone [https://github.com/DevMoazAI/Interview.ai-Personality-Prediction.git](https://github.com/DevMoazAI/Interview.ai-Personality-Prediction.git)
-cd Interview.ai-Personality-Prediction
+* **Dataset:** This system requires a custom, proprietary dataset containing annotated interview videos and corresponding CVs, labeled with personality trait scores (e.g., OCEAN scores).
+
+### Prediction Flow
+
+The system operates via multi-stage processing:
+
+1.  Input video and CV file are received.
+2.  OpenCV and NLP pipelines extract features concurrently.
+3.  Features are concatenated and fed into the trained **TensorFlow** model.
+4.  Personality trait scores are outputted.
+
+***
+
+## 🤝 Contribution
+
+Due to the private nature of the code, direct code contributions are not accepted. However, technical feedback and bug reports related to the project documentation are welcome!
+
+***
+
+## 📄 License
+
+(Insert your chosen license here, e.g., MIT License)
